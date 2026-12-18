@@ -1,10 +1,10 @@
 # Mini Expense Tracker
 
-[![Live Website](https://img.shields.io/badge/Live%20Website-Visit%20App-404258?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/Mini-Expense-Tracker/)
-[![HTML5](https://img.shields.io/badge/HTML5-474E68?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-50577A?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-6B728E?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![License: MIT](https://img.shields.io/badge/License-MIT-404258?style=for-the-badge)](LICENSE)
+[![Live Website](https://img.shields.io/badge/Live%20Website-Visit%20App-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/Mini-Expense-Tracker/)
+[![HTML5](https://img.shields.io/badge/HTML5-141414?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-242424?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License: MIT](https://img.shields.io/badge/License-MIT-000000?style=for-the-badge)](LICENSE)
 
 > **A lightweight, responsive client-side web application for tracking daily expenses by category with real-time totals and browser persistence.**
 
